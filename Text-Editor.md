@@ -1,4 +1,4 @@
-### Text Editor commonly used by software developer:
+### Text Editor commonly used by software developers:
 * [Sublime Text](https://en.wikipedia.org/wiki/Sublime_Text)
 * [Atom](https://en.wikipedia.org/wiki/Atom_(text_editor))
 * [Brackets](https://en.wikipedia.org/wiki/Brackets_(text_editor))
