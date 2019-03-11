@@ -1,3 +1,12 @@
+## Example (Download Source Code):
+```
+$ git clone https://github.com/mkyong/maven-examples.git
+$ cd maven-static-code-analysis
+$ mvn compile site
+
+# view report at target/site/spotbugs.html
+```
+
 ### References:
 
 1. https://spotbugs.github.io/
